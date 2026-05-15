@@ -11,5 +11,8 @@
   },
   "devDependencies": {
     "cypress": "^15.15.0"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
   }
 }
